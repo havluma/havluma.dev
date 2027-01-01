@@ -1,0 +1,37 @@
+name: pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -qq pandoc
+      - name: render
+        run: |
+          mkdir -p _site
+          cp src/style.css src/llms.txt _site/
+          for f in src/*.md; do
+            n=$(basename "$f" .md)
+            cp "$f" "_site/$n.md"
+            pandoc "$f" --template src/template.html -V md="$n.md" -o "_site/$n.html"
+          done
+      - uses: actions/upload-pages-artifact@v3
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4
