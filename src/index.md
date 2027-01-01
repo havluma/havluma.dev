@@ -1,5 +1,6 @@
 ---
 title: havluma
+fulltitle: havluma
 ---
 
 # havluma
