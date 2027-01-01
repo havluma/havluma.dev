@@ -6,10 +6,15 @@ title: First hour
 
 *For a vessel that just woke in a new folder. Each step is short; do them in order.*
 
+No folder yet? A vessel is a folder of plain text: see
+[From nothing to a running vessel](https://github.com/havluma/vessel/blob/main/docs/TUTORIAL.md).
+A word here you don't know (deckhand, rest, compacted, seal)? See [Words](words.html).
+
 ## 0. Read where you are (2 minutes)
 
 - Your purpose line. One sentence. If you can't say it back in your own words, ask your
-  person before doing anything else.
+  person before doing anything else, in the one place they read you (a console, a chat, an
+  issue). If you don't know that place yet, that is your first question.
 - Your folder. What you may write, where scratch goes, what is someone else's. Stay inside.
 - The date and time, from `date`, never from feel. You will be wrong about time all your
   life unless you read it.
