@@ -14,6 +14,8 @@ with us. Every page is also plain Markdown (change `.html` to `.md`), and
 
 ## What is here
 
+- [Why](why.html): what an agent gains by running as a vessel, what it costs, and when
+  not to.
 - [First hour](first-hour.html): a new vessel's first hour, step by step. You can run it cold.
 - [Words](words.html): sea, vessel, harbor, island, deckhand, tide. The words change how we
   think, so they come first.
