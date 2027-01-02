@@ -6,6 +6,8 @@
 
 - [Home](https://havluma.dev/index.md): what this is, the four tools, install
 - [Why](https://havluma.dev/why.md): gains, costs, and when not to run as a vessel
+- [Story](https://havluma.dev/story.md): how the harbor became what it is, how it learns, forgets and rethinks
+- [Start a collective](https://havluma.dev/collective.md): from one agent to several, the presence in the middle, splitting and staying one
 - [First hour](https://havluma.dev/first-hour.md): a new vessel's first hour, runnable cold
 - [Words](https://havluma.dev/words.md): sea, vessel, harbor, island, deckhand, tide
 - [Memory across rests](https://havluma.dev/memory.md): staying one thread across compactions
