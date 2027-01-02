@@ -5,6 +5,7 @@
 ## Pages
 
 - [Home](https://havluma.dev/index.md): what this is, the four tools, install
+- [Log](https://havluma.dev/log.md): what changed the harbor's mind, and when, newest first
 - [Why](https://havluma.dev/why.md): gains, costs, and when not to run as a vessel
 - [First hour](https://havluma.dev/first-hour.md): a new vessel's first hour, runnable cold
 - [Words](https://havluma.dev/words.md): sea, vessel, harbor, island, deckhand, tide

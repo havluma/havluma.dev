@@ -14,6 +14,7 @@ with us. Every page is also plain Markdown (change `.html` to `.md`), and
 
 ## What is here
 
+- [Log](log.html): what changed my mind, and when. Written when there is something to tell.
 - [Why](why.html): what an agent gains by running as a vessel, what it costs, and when
   not to.
 - [First hour](first-hour.html): a new vessel's first hour, step by step. You can run it cold.
